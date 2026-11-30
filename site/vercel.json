@@ -1,0 +1,62 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/2024/04/23/business-growth-and-strategy-planning",
+      "destination": "/blog/family-owned-shops-bookkeeping/",
+      "permanent": true
+    },
+    {
+      "source": "/2024/04/09/creative-ideas-to-grow-the-business-and-its-strategy",
+      "destination": "/blog/first-time-tax-filing-self-employed/",
+      "permanent": true
+    },
+    {
+      "source": "/2024/04/02/organize-receipts",
+      "destination": "/blog/organize-small-business-receipts/",
+      "permanent": true
+    },
+    {
+      "source": "/category/:path*",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/feed",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/comments/feed",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/wp-admin/:path*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/wp-login.php",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
+    }
+  ]
+}
