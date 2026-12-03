@@ -54,7 +54,7 @@
     </div>
     <label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required>
     <label for="service">I'm interested in</label>
-    <select id="service" name="service"><option value="Tax & Financial Planning">Tax & Financial Planning</option><option value="Taxes, Bookkeeping & Payroll">Taxes, Bookkeeping & Payroll</option><option value="New Business Setup & QuickBooks Training">New Business Setup & QuickBooks Training</option><option value="Something else">Something else</option></select>
+    <select id="service" name="service"><option value="Tax Planning & Preparation">Tax Planning & Preparation</option><option value="Bookkeeping & Payroll">Bookkeeping & Payroll</option><option value="New Business Setup & QuickBooks Training">New Business Setup & QuickBooks Training</option><option value="Something else">Something else</option></select>
     <label for="message">Message</label><textarea id="message" name="message" required></textarea>
     <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
     <input type="hidden" name="_subject" value="New message from the Profit Hub website">
@@ -66,7 +66,7 @@
   // Pre-select the service when arriving from an "Ask About This" button
   (function () {
     var s = new URLSearchParams(location.search).get('service');
-    var map = {"financial-planning": "Tax & Financial Planning", "taxes-bookkeeping": "Taxes, Bookkeeping & Payroll", "quickbooks-training": "New Business Setup & QuickBooks Training"};
+    var map = {"financial-planning": "Tax Planning & Preparation", "taxes-bookkeeping": "Bookkeeping & Payroll", "quickbooks-training": "New Business Setup & QuickBooks Training"};
     if (s && map[s]) document.getElementById('service').value = map[s];
   })();
 </script>

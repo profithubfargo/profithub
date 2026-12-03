@@ -49,22 +49,22 @@ ICONS = {
 }
 
 SERVICES = [
-    dict(slug="financial-planning", icon="plan", title="Tax & Financial Planning",
-         short="Strategic financial planning services provide the clarity you need with tailored roadmaps that align with your goals.",
+    dict(slug="financial-planning", icon="plan", title="Tax Planning & Preparation",
+         short="Tax preparation done right, plus year-round planning and a tailored roadmap that aligns with your goals, so there are fewer surprises at filing time.",
          body=[
              "Strategic financial planning gives you the clarity you need, with a tailored roadmap that lines up with your goals. We look at where your business is today, where you want it to go, and the steps that will get you there.",
              "Tax planning is part of that roadmap. We look ahead during the year, not just at filing time, so there are fewer surprises when your return is due.",
-         ],
-         points=["Year-round tax planning, not just at tax time", "Get a clear picture of where your money is going", "Set realistic goals and a plan to reach them",
-                 "Make data-driven decisions with confidence", "Unlock new opportunities for business growth"]),
-    dict(slug="taxes-bookkeeping", icon="tax", title="Taxes, Bookkeeping & Payroll",
-         short="Drowning in receipts and financial data with no clear picture of your business's financial health? Gain the insights you need to make informed decisions and grow your business.",
-         body=[
-             "Drowning in receipts and financial data with no clear picture of your business's financial health? We take the bookkeeping, payroll, sales tax and tax work off your plate so you can see exactly where you stand and grow with confidence.",
              "Our tax specialist brings more than 30 years of experience, so your return is done right and you aren't leaving money on the table.",
          ],
+         points=["Tax preparation for small businesses and the self-employed", "Year-round tax planning, not just at tax time", "Get a clear picture of where your money is going", "Set realistic goals and a plan to reach them",
+                 "Make data-driven decisions with confidence", "Unlock new opportunities for business growth"]),
+    dict(slug="taxes-bookkeeping", icon="tax", title="Bookkeeping & Payroll",
+         short="Drowning in receipts and financial data with no clear picture of your business's financial health? Gain the insights you need to make informed decisions and grow your business.",
+         body=[
+             "Drowning in receipts and financial data with no clear picture of your business's financial health? We take the bookkeeping, payroll and sales tax work off your plate so you can see exactly where you stand and grow with confidence.",
+         ],
          points=["Bookkeeping that stays current all year", "Payroll and HR support", "Sales tax filing and reporting",
-                 "Tax preparation for small businesses and the self-employed", "Streamlined processes that save you time"]),
+                 "Streamlined processes that save you time"]),
     dict(slug="quickbooks-training", icon="qb", title="New Business Setup & QuickBooks Training",
          short="Got a brilliant business idea but feel stuck on the money side? Let's walk through everything you need to know when planning your finances and setting it up, including QuickBooks training.",
          body=[
