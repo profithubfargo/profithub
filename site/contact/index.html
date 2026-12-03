@@ -39,11 +39,11 @@
     <ul class="contact-list">
       <li><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span><div><strong>Phone</strong><a href="tel:+17016392505">701-639-2505</a></div></li>
       <li><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></span><div><strong>Email</strong><a href="mailto:joyelle@profithubfargo.com">joyelle@profithubfargo.com</a></div></li>
-      <li><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span><div><strong>Office</strong>675 13th Ave E, Ste 101<br>West Fargo, ND 58078</div></li>
+      <li><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span><div><strong>Office</strong>675 13th Ave E, Ste 102<br>West Fargo, ND 58078</div></li>
       <li><span class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6.5c0-.7.5-1 1-1h2V2h-3c-3 0-4 2-4 4.3V8H8v3.5h2V22h4V11.5h2.7L17 8z"/></svg></span><div><strong>Facebook</strong><a href="https://www.facebook.com/profithubfargo" target="_blank" rel="noopener">facebook.com/profithubfargo</a></div></li>
     </ul>
     <iframe class="map" title="Map to Profit Hub Tax &amp; Accounting" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-      src="https://www.google.com/maps?q=675+13th+Ave+E+Ste+101,+West+Fargo,+ND+58078&amp;output=embed"></iframe>
+      src="https://www.google.com/maps?q=675+13th+Ave+E+Ste+102,+West+Fargo,+ND+58078&amp;output=embed"></iframe>
   </div>
   <form class="form" id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
     <h3>Send us a message</h3>
@@ -54,7 +54,7 @@
     </div>
     <label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required>
     <label for="service">I'm interested in</label>
-    <select id="service" name="service"><option value="Financial Planning">Financial Planning</option><option value="Taxes & Bookkeeping">Taxes & Bookkeeping</option><option value="QuickBooks Training">QuickBooks Training</option><option value="Something else">Something else</option></select>
+    <select id="service" name="service"><option value="Tax & Financial Planning">Tax & Financial Planning</option><option value="Taxes, Bookkeeping & Payroll">Taxes, Bookkeeping & Payroll</option><option value="New Business Setup & QuickBooks Training">New Business Setup & QuickBooks Training</option><option value="Something else">Something else</option></select>
     <label for="message">Message</label><textarea id="message" name="message" required></textarea>
     <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
     <input type="hidden" name="_subject" value="New message from the Profit Hub website">
@@ -66,7 +66,7 @@
   // Pre-select the service when arriving from an "Ask About This" button
   (function () {
     var s = new URLSearchParams(location.search).get('service');
-    var map = {"financial-planning": "Financial Planning", "taxes-bookkeeping": "Taxes & Bookkeeping", "quickbooks-training": "QuickBooks Training"};
+    var map = {"financial-planning": "Tax & Financial Planning", "taxes-bookkeeping": "Taxes, Bookkeeping & Payroll", "quickbooks-training": "New Business Setup & QuickBooks Training"};
     if (s && map[s]) document.getElementById('service').value = map[s];
   })();
 </script>
@@ -86,7 +86,7 @@
       <div>
         <h4>Contact Us</h4>
         <ul>
-          <li>675 13th Ave E, Ste 101<br>West Fargo, ND 58078</li>
+          <li>675 13th Ave E, Ste 102<br>West Fargo, ND 58078</li>
           <li><a href="tel:+17016392505">701-639-2505</a></li>
           <li><a href="mailto:joyelle@profithubfargo.com">joyelle@profithubfargo.com</a></li>
         </ul>

@@ -14,7 +14,7 @@ SITE_URL = "https://profithubfargo.com"
 NAME = "Profit Hub Tax & Accounting"
 PHONE = "701-639-2505"
 EMAIL = "joyelle@profithubfargo.com"
-ADDRESS1 = "675 13th Ave E, Ste 101"
+ADDRESS1 = "675 13th Ave E, Ste 102"
 ADDRESS2 = "West Fargo, ND 58078"
 FACEBOOK = "https://www.facebook.com/profithubfargo"
 # Formspree form that delivers to joyelle@. Replace YOUR_FORM_ID once the form is created.
@@ -49,27 +49,28 @@ ICONS = {
 }
 
 SERVICES = [
-    dict(slug="financial-planning", icon="plan", title="Financial Planning",
+    dict(slug="financial-planning", icon="plan", title="Tax & Financial Planning",
          short="Strategic financial planning services provide the clarity you need with tailored roadmaps that align with your goals.",
          body=[
              "Strategic financial planning gives you the clarity you need, with a tailored roadmap that lines up with your goals. We look at where your business is today, where you want it to go, and the steps that will get you there.",
+             "Tax planning is part of that roadmap. We look ahead during the year, not just at filing time, so there are fewer surprises when your return is due.",
          ],
-         points=["Get a clear picture of where your money is going", "Set realistic goals and a plan to reach them",
+         points=["Year-round tax planning, not just at tax time", "Get a clear picture of where your money is going", "Set realistic goals and a plan to reach them",
                  "Make data-driven decisions with confidence", "Unlock new opportunities for business growth"]),
-    dict(slug="taxes-bookkeeping", icon="tax", title="Taxes & Bookkeeping",
+    dict(slug="taxes-bookkeeping", icon="tax", title="Taxes, Bookkeeping & Payroll",
          short="Drowning in receipts and financial data with no clear picture of your business's financial health? Gain the insights you need to make informed decisions and grow your business.",
          body=[
-             "Drowning in receipts and financial data with no clear picture of your business's financial health? We take the bookkeeping, payroll and tax work off your plate so you can see exactly where you stand and grow with confidence.",
+             "Drowning in receipts and financial data with no clear picture of your business's financial health? We take the bookkeeping, payroll, sales tax and tax work off your plate so you can see exactly where you stand and grow with confidence.",
              "Our tax specialist brings more than 30 years of experience, so your return is done right and you aren't leaving money on the table.",
          ],
-         points=["Bookkeeping that stays current all year", "Payroll and HR support",
+         points=["Bookkeeping that stays current all year", "Payroll and HR support", "Sales tax filing and reporting",
                  "Tax preparation for small businesses and the self-employed", "Streamlined processes that save you time"]),
-    dict(slug="quickbooks-training", icon="qb", title="QuickBooks Training",
+    dict(slug="quickbooks-training", icon="qb", title="New Business Setup & QuickBooks Training",
          short="Got a brilliant business idea but feel stuck on the money side? Let's walk through everything you need to know when planning your finances and setting it up, including QuickBooks training.",
          body=[
              "Got a brilliant business idea but feel stuck on the money side? We'll walk you through everything you need to know to plan your finances and get set up, including hands-on QuickBooks training at your pace.",
          ],
-         points=["QuickBooks setup for new businesses", "One-on-one training in plain language",
+         points=["Help getting a new business started", "QuickBooks setup for new businesses", "One-on-one training in plain language",
                  "Clean-up help for books that got away from you", "Confidence to run your own numbers"]),
 ]
 
@@ -234,7 +235,7 @@ def home():
     body = f"""
 <section class="hero"><div class="container">
   <div>
-    <span class="eyebrow">Tax · Bookkeeping · Financial Planning</span>
+    <span class="eyebrow">Tax · Bookkeeping · Payroll · Planning</span>
     <h1>Where Numbers Add Up and <em>Savings Multiply</em></h1>
     <ul class="hero-points">
       <li>Gain crystal-clear visibility into your financials</li>
@@ -326,7 +327,7 @@ def about():
     <p>We recognize the financial hurdles that ambitious small business owners face every day. Our tax, bookkeeping and financial management services give you the clarity and insights you need to make informed decisions and drive sustainable growth.</p>
     <ul class="checks">
       <li>More than 30 years of tax experience</li>
-      <li>Bookkeeping, payroll and HR support under one roof</li>
+      <li>Bookkeeping, payroll, sales tax and HR support under one roof</li>
       <li>Plain-language answers and hands-on QuickBooks training</li>
       <li>Local, in West Fargo, and part of the small business community</li>
     </ul>
@@ -353,10 +354,10 @@ def services():
   <div class="service-badge"><div class="icon">{ICONS[s['icon']]}</div><h2>{s['title']}</h2><a class="btn btn--primary" href="/contact/?service={s['slug']}">Ask About This</a></div>
   <div>{paras}<ul class="checks">{pts}</ul></div>
 </div></div>"""
-    body = page_hero("Our Services", "Tax, bookkeeping, financial planning and QuickBooks training for small business owners across the Fargo-Moorhead area.", "Services") + f"""
+    body = page_hero("Our Services", "Tax preparation and planning, bookkeeping, payroll, sales tax, new business setup and QuickBooks training for small business owners across the Fargo-Moorhead area.", "Services") + f"""
 <section class="section" style="padding-top:30px"><div class="container">{blocks}</div></section>
 {cta_band()}"""
-    return layout("/services/", "Services", "Financial planning, taxes, bookkeeping, payroll and QuickBooks training for small businesses in West Fargo, ND.", body)
+    return layout("/services/", "Services", "Tax preparation and planning, bookkeeping, payroll, sales tax, new business setup and QuickBooks training for small businesses in West Fargo, ND.", body)
 
 
 def post_card(p):
@@ -401,7 +402,7 @@ def contact():
       <li><span class="icon">{ICONS['fb']}</span><div><strong>Facebook</strong><a href="{FACEBOOK}" target="_blank" rel="noopener">facebook.com/profithubfargo</a></div></li>
     </ul>
     <iframe class="map" title="Map to Profit Hub Tax &amp; Accounting" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-      src="https://www.google.com/maps?q=675+13th+Ave+E+Ste+101,+West+Fargo,+ND+58078&amp;output=embed"></iframe>
+      src="https://www.google.com/maps?q=675+13th+Ave+E+Ste+102,+West+Fargo,+ND+58078&amp;output=embed"></iframe>
   </div>
   <form class="form" id="contact-form" action="{FORM_ACTION}" method="POST">
     <h3>Send us a message</h3>
